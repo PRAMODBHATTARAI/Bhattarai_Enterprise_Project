@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhattarai Enterprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bhattarai Enterprise</h1>
+        <p class="address">YANGANG BAZAR, PTC ROAD</p>
+        <p class="whatsapp">WhatsApp: 8101481610</p>
+
+        <div class="form-group">
+            <label for="service">Choose Service:</label>
+            <select id="service">
+                <option value="Print">Print</option>
+                <option value="Print & Lamination">Print & Lamination</option>
+                <option value="Lamination Only">Lamination Only</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="paper">Paper Type:</label>
+            <select id="paper">
+                <option value="A4">A4</option>
+                <option value="A4 Photo">A4 Photo</option>
+                <option value="4x6 Photo">4x6 Photo</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="pcs">Number of pcs:</label>
+            <input type="number" id="pcs" min="1" value="1">
+        </div>
+
+        <button onclick="printOrder()">Print Order</button>
+
+        <div id="summary" class="summary"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
